@@ -1,0 +1,38 @@
+--- a/customer/boards/Kconfig_lcd
++++ b/customer/boards/Kconfig_lcd
+@@ -268,6 +268,11 @@
+          config LCD_USING_SPI_ST7789_GTM024_08_SPI8P
+             bool "2.4 rect SPI LCD for test box(GTM024_08_SPI8P_LCM)"
+             select LCD_USING_ST7789_GTM024_08_SPI8P
++            select BSP_LCDC_USING_SPI_DCX_1DATA
++
++        config LCD_USING_ST7305_200X200_SPI
++            bool "1.54 rect reflective LCD (200x200 ST7305)"
++            select LCD_USING_ST7305
+             select BSP_LCDC_USING_SPI_DCX_1DATA
+ 
+         config LCD_USING_ILI9327_240x400_DBI
+@@ -545,6 +550,7 @@
+         default 480 if LCD_USING_ED_LB5XSPI14901
+         default 480 if LCD_USING_ED_LB5XSPI14901_DDR
+         default 320 if LCD_USING_SPI_ST7789_GTM024_08_SPI8P
++        default 200 if LCD_USING_ST7305_200X200_SPI
+         default 240 if LCD_USING_ILI9327_240x400_DBI
+         default 240 if LCD_USING_GC9307_240x284_SPI
+         default 240 if LCD_USING_ST7789_240x320_DBI
+@@ -599,6 +605,7 @@
+         default 480 if LCD_USING_ED_LB5XSPI14901
+         default 480 if LCD_USING_ED_LB5XSPI14901_DDR
+         default 240 if LCD_USING_SPI_ST7789_GTM024_08_SPI8P
++        default 200 if LCD_USING_ST7305_200X200_SPI
+         default 400 if LCD_USING_ILI9327_240x400_DBI
+         default 284 if LCD_USING_GC9307_240x284_SPI
+         default 320 if LCD_USING_ST7789_240x320_DBI
+@@ -652,6 +659,7 @@
+         default 315 if LCD_USING_ED_LB5XSPI14901
+         default 315 if LCD_USING_ED_LB5XSPI14901_DDR
+         default 167 if LCD_USING_SPI_ST7789_GTM024_08_SPI8P
++        default 200 if LCD_USING_ST7305_200X200_SPI
+         default 130 if LCD_USING_ILI9327_240x400_DBI
+         default 203 if LCD_USING_GC9307_240x284_SPI
+         default 120 if LCD_USING_ST7789_240x320_DBI
